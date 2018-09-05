@@ -1,3 +1,3 @@
 Welcome to the BookFace wiki!
 
-https://github.com/edruskat14/BookFace.wiki.git
+https://github.com/edruskat14/BookFace/wiki/Backend-Routes
