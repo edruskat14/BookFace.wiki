@@ -9,7 +9,7 @@
 |||
 |index for username, session token|
 
-##Friends
+## Friends
 |Column Name|Type|Details|
 |-----------|----|-------|
 |id|integer|primary key|
