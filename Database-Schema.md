@@ -1,1 +1,4 @@
-Schema here
+
+|Column Name|Type|Details|
+|-----------|----|-------|
+|id|integer|primary key|
