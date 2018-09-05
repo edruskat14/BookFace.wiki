@@ -15,6 +15,7 @@
 |id|integer|primary key|
 |friend_a id|integer|required|
 |friend_b id|integer|required|
+|timestamps|
 
 ## Comments
 |Column Name|Type|Details|
@@ -25,4 +26,4 @@
 |receiver id|integer||
 |response to id???|integer||
 |response to would be the comment to which this commend responds(if there is one)|
-
+|post date(timestamps)|
