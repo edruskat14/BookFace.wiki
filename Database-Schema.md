@@ -15,3 +15,14 @@
 |id|integer|primary key|
 |friend_a id|integer|required|
 |friend_b id|integer|required|
+
+## Comments
+|Column Name|Type|Details|
+|-----------|----|-------|
+|id|integer|primary key|
+|body|text|required|
+|commenter id|integer|required|
+|receiver id|integer||
+|response to id???|integer||
+|response to would be the comment to which this commend responds(if there is one)|
+
