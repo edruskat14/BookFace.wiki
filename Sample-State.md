@@ -25,7 +25,7 @@ entities: {
     comments: [2, 3]  
    },  
    * *  2: {  
-    * * * id: 2,
+    * * * id: 2,  
     username: 'Dwight_Shelford',  
     password_digest: 'fhansiyrnu&^876uayfoiutf',  
     session_token: 'uhdfnoingvlnda',  
