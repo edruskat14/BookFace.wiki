@@ -1,8 +1,8 @@
 {  
 entities: {  
  * users: {  
-  1. 1: {  
-   id: 1,  
+  * * 1: {  
+   * * * id: 1,  
    username: 'MichaelScott',  
    password_digest: 'a*&67645tpbr76tr78637np98ynrpo8pnry',  
    session_token: 'msmbkdkjxcvixijsijs',  
@@ -24,7 +24,8 @@ entities: {
     friends: [2, 3, 4, 5, 6],  
     comments: [2, 3]  
    },  
-   2. 2: {  
+   * *  2: {  
+    * * * id: 2,
     username: 'Dwight_Shelford',  
     password_digest: 'fhansiyrnu&^876uayfoiutf',  
     session_token: 'uhdfnoingvlnda',  
