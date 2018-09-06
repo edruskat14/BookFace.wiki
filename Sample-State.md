@@ -1,7 +1,7 @@
 {  
 entities: {  
- users: {  
-  1: {  
+ * users: {  
+  1. 1: {  
    id: 1,  
    username: 'MichaelScott',  
    password_digest: 'a*&67645tpbr76tr78637np98ynrpo8pnry',  
@@ -24,7 +24,7 @@ entities: {
     friends: [2, 3, 4, 5, 6],  
     comments: [2, 3]  
    },  
-   2: {  
+   2. 2: {  
     username: 'Dwight_Shelford',  
     password_digest: 'fhansiyrnu&^876uayfoiutf',  
     session_token: 'uhdfnoingvlnda',  
@@ -40,15 +40,15 @@ entities: {
       comments: [1]  
      }  
     },  
-   ui: {  
+   * ui: {  
     loading: true/false  
    },  
-   errors: {  
+   * errors: {  
     sign_up: ["Username can't be blank", "password must be more than 6 characters"],  
     login: ["incorrect username or password"],  
     comments: ["Comment can not be blank"]  
     },  
-   session: {  
+  *  session: {  
     current_user.id: x  
    }  
 }
