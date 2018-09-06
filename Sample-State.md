@@ -1,8 +1,13 @@
 {
+
 entities: {
+
  users: {
+
   1: {
+
    id: 1,
+
    username: 'MichaelScott',
    password_digest: 'a*&67645tpbr76tr78637np98ynrpo8pnry',
    session_token: 'msmbkdkjxcvixijsijs',
