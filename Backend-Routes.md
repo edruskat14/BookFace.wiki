@@ -1,9 +1,13 @@
+# HTML
+* 'GET' - /StaticPagesController#root
+
 # Users
 * 'GET' - api/users/:id      (show)
 * 'POST' - api/users/
 
 
 # Session
+* 'GET' - api/session    (The current active session (The news feed) ?????)
 * 'POST' - api/session
 * 'DELETE' - api/session
 
