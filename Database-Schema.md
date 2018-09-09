@@ -34,5 +34,4 @@
 |commenter id|integer|required|
 |post_id|integer|required|
 |response_to_id|integer|optional|
-|response to would be the comment to which this comment responds(if there is one)|
 |timestamps|
